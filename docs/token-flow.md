@@ -18,7 +18,7 @@
     React sends the authorization code plus the code verifier (the original secret) to Keycloak's token endpoint.
 
 6. **Keycloak → React:**
-    Keycloak hashes the code verifier and compares it to the code challenge it saved in step 2. If they match, it sends back the tokens (access, refresh and ID tokens)." >> docs/token-flow.md
+    Keycloak hashes the code verifier and compares it to the code challenge it saved in step 2. If they match, it sends back the tokens (access, refresh and ID tokens)." 
 
 7. **React → API:**
      React calls the API with the access token in the header: Authorization: Bearer <token>.
